@@ -1,0 +1,564 @@
+{
+  "feature_version": "causal-hourly-v1",
+  "chosen_parameters": {
+    "criterion": "squared_error",
+    "max_features": 1.0,
+    "min_samples_split": 2,
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 1,
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_leaf": 5
+  },
+  "selection": "mean validation MAE across both series; test never used for selection",
+  "series": {
+    "ETTh1": {
+      "raw_rows": 17420,
+      "feature_rows": 17252,
+      "train_rows": 12026,
+      "validation_rows": 2613,
+      "test_rows": 2613,
+      "test_coverage": 1.0,
+      "validation_start": "2017-11-21T02:00:00",
+      "test_start": "2018-03-09T23:00:00",
+      "test_end": "2018-06-26T19:00:00",
+      "threshold": 33.55599975585937,
+      "threshold_unit": "original OT scale",
+      "train_seconds": 32.92776380000032,
+      "test_batch_predict_seconds": 0.07003459999987172,
+      "model_bytes": 21508303,
+      "model_sha256": "7f206c5b623b436f7ff058e2b62eeef53e9df381e2d856f6942bb51a8d45a850",
+      "data_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "comparison": {
+        "random_forest": {
+          "mae": 0.4466873654005416,
+          "rmse": 0.6563487240878866,
+          "samples": 2613,
+          "threshold_precision": null,
+          "threshold_recall": null,
+          "threshold_f1": null,
+          "confusion": {
+            "tn": 2613,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0
+          },
+          "reference_events": 0,
+          "events_predicted_one_hour_before": 0
+        },
+        "persistence": {
+          "mae": 0.44480175774443254,
+          "rmse": 0.6589475910971982,
+          "samples": 2613,
+          "threshold_precision": null,
+          "threshold_recall": null,
+          "threshold_f1": null,
+          "confusion": {
+            "tn": 2613,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0
+          },
+          "reference_events": 0,
+          "events_predicted_one_hour_before": 0
+        },
+        "previous_day": {
+          "mae": 1.695682354257155,
+          "rmse": 2.2656293983147,
+          "samples": 2613,
+          "threshold_precision": null,
+          "threshold_recall": null,
+          "threshold_f1": null,
+          "confusion": {
+            "tn": 2613,
+            "fp": 0,
+            "fn": 0,
+            "tp": 0
+          },
+          "reference_events": 0,
+          "events_predicted_one_hour_before": 0
+        }
+      },
+      "monthly": {
+        "2018-03": {
+          "random_forest": {
+            "mae": 0.45075105547611,
+            "rmse": 0.6589255304851195,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 0.4566578711814376,
+            "rmse": 0.6773227667246257,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 1.6739678612728877,
+            "rmse": 2.2731597423844563,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-04": {
+          "random_forest": {
+            "mae": 0.44747601513844315,
+            "rmse": 0.6081743480836821,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 0.45001942639549575,
+            "rmse": 0.6035559297028364,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 1.936620826439725,
+            "rmse": 2.5731583066240122,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-05": {
+          "random_forest": {
+            "mae": 0.4928575941583456,
+            "rmse": 0.751950858837203,
+            "samples": 744,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 744,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 0.48278091223009173,
+            "rmse": 0.7546283341048753,
+            "samples": 744,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 744,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 1.713555081557202,
+            "rmse": 2.2552546079729243,
+            "samples": 744,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 744,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-06": {
+          "random_forest": {
+            "mae": 0.3868999943407496,
+            "rmse": 0.5805869303987891,
+            "samples": 620,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 620,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 0.3830516023020591,
+            "rmse": 0.576342610069804,
+            "samples": 620,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 620,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 1.412962931202304,
+            "rmse": 1.8525982875112015,
+            "samples": 620,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 620,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        }
+      }
+    },
+    "ETTh2": {
+      "raw_rows": 17420,
+      "feature_rows": 17252,
+      "train_rows": 12026,
+      "validation_rows": 2613,
+      "test_rows": 2613,
+      "test_coverage": 1.0,
+      "validation_start": "2017-11-21T02:00:00",
+      "test_start": "2018-03-09T23:00:00",
+      "test_end": "2018-06-26T19:00:00",
+      "threshold": 47.32899856567383,
+      "threshold_unit": "original OT scale",
+      "train_seconds": 30.43746349999992,
+      "test_batch_predict_seconds": 0.0792618999998922,
+      "model_bytes": 21471871,
+      "model_sha256": "018210a2e2f53ac7fd457ce4a58b24923f7e5d70b8834535e81ea719cbfa75c7",
+      "data_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+      "comparison": {
+        "random_forest": {
+          "mae": 0.4931519941902028,
+          "rmse": 0.7161963589734017,
+          "samples": 2613,
+          "threshold_precision": 0.8387096774193549,
+          "threshold_recall": 0.6666666666666666,
+          "threshold_f1": 0.7428571428571429,
+          "confusion": {
+            "tn": 2569,
+            "fp": 5,
+            "fn": 13,
+            "tp": 26
+          },
+          "reference_events": 10,
+          "events_predicted_one_hour_before": 3
+        },
+        "persistence": {
+          "mae": 0.9995489952621722,
+          "rmse": 1.3526150990997947,
+          "samples": 2613,
+          "threshold_precision": 0.7435897435897436,
+          "threshold_recall": 0.7435897435897436,
+          "threshold_f1": 0.7435897435897436,
+          "confusion": {
+            "tn": 2564,
+            "fp": 10,
+            "fn": 10,
+            "tp": 29
+          },
+          "reference_events": 10,
+          "events_predicted_one_hour_before": 0
+        },
+        "previous_day": {
+          "mae": 3.654840978862589,
+          "rmse": 4.953601532789675,
+          "samples": 2613,
+          "threshold_precision": 0.4864864864864865,
+          "threshold_recall": 0.46153846153846156,
+          "threshold_f1": 0.47368421052631576,
+          "confusion": {
+            "tn": 2555,
+            "fp": 19,
+            "fn": 21,
+            "tp": 18
+          },
+          "reference_events": 10,
+          "events_predicted_one_hour_before": 3
+        }
+      },
+      "monthly": {
+        "2018-03": {
+          "random_forest": {
+            "mae": 0.47437499211195505,
+            "rmse": 0.6810968568204094,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 1.0762051057725412,
+            "rmse": 1.475512944031444,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 3.440027413611601,
+            "rmse": 4.638737253374435,
+            "samples": 529,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 529,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-04": {
+          "random_forest": {
+            "mae": 0.5024824341671752,
+            "rmse": 0.7220576184472108,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "persistence": {
+            "mae": 1.101111102104187,
+            "rmse": 1.4343446899295653,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 4.287977827919854,
+            "rmse": 5.857523133656083,
+            "samples": 720,
+            "threshold_precision": null,
+            "threshold_recall": null,
+            "threshold_f1": null,
+            "confusion": {
+              "tn": 720,
+              "fp": 0,
+              "fn": 0,
+              "tp": 0
+            },
+            "reference_events": 0,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-05": {
+          "random_forest": {
+            "mae": 0.5025820911206264,
+            "rmse": 0.743607622996033,
+            "samples": 744,
+            "threshold_precision": 0.8571428571428571,
+            "threshold_recall": 0.5454545454545454,
+            "threshold_f1": 0.6666666666666666,
+            "confusion": {
+              "tn": 732,
+              "fp": 1,
+              "fn": 5,
+              "tp": 6
+            },
+            "reference_events": 2,
+            "events_predicted_one_hour_before": 1
+          },
+          "persistence": {
+            "mae": 0.8254872598955708,
+            "rmse": 1.1930772243700694,
+            "samples": 744,
+            "threshold_precision": 0.8181818181818182,
+            "threshold_recall": 0.8181818181818182,
+            "threshold_f1": 0.8181818181818182,
+            "confusion": {
+              "tn": 731,
+              "fp": 2,
+              "fn": 2,
+              "tp": 9
+            },
+            "reference_events": 2,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 3.215751317239577,
+            "rmse": 4.329021199339364,
+            "samples": 744,
+            "threshold_precision": 0.36363636363636365,
+            "threshold_recall": 0.36363636363636365,
+            "threshold_f1": 0.36363636363636365,
+            "confusion": {
+              "tn": 726,
+              "fp": 7,
+              "fn": 7,
+              "tp": 4
+            },
+            "reference_events": 2,
+            "events_predicted_one_hour_before": 0
+          }
+        },
+        "2018-06": {
+          "random_forest": {
+            "mae": 0.4870215509639732,
+            "rmse": 0.7049647814360199,
+            "samples": 620,
+            "threshold_precision": 0.8333333333333334,
+            "threshold_recall": 0.7142857142857143,
+            "threshold_f1": 0.7692307692307693,
+            "confusion": {
+              "tn": 588,
+              "fp": 4,
+              "fn": 8,
+              "tp": 20
+            },
+            "reference_events": 8,
+            "events_predicted_one_hour_before": 2
+          },
+          "persistence": {
+            "mae": 1.0250750141759073,
+            "rmse": 1.3250875758866356,
+            "samples": 620,
+            "threshold_precision": 0.7142857142857143,
+            "threshold_recall": 0.7142857142857143,
+            "threshold_f1": 0.7142857142857143,
+            "confusion": {
+              "tn": 584,
+              "fp": 8,
+              "fn": 8,
+              "tp": 20
+            },
+            "reference_events": 8,
+            "events_predicted_one_hour_before": 0
+          },
+          "previous_day": {
+            "mae": 3.629777354578818,
+            "rmse": 4.766953041628988,
+            "samples": 620,
+            "threshold_precision": 0.5384615384615384,
+            "threshold_recall": 0.5,
+            "threshold_f1": 0.5185185185185185,
+            "confusion": {
+              "tn": 580,
+              "fp": 12,
+              "fn": 14,
+              "tp": 14
+            },
+            "reference_events": 8,
+            "events_predicted_one_hour_before": 3
+          }
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "sklearn": "1.8.0",
+    "pandas": "3.0.0",
+    "numpy": "2.5.4"
+  }
+}

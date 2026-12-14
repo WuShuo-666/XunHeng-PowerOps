@@ -1,0 +1,82 @@
+name: xunheng-powerops-demo
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: powerops
+      MYSQL_USER: powerops
+      MYSQL_PASSWORD: ${POWER_DB_PASSWORD:?set database password}
+      MYSQL_ROOT_PASSWORD: ${POWER_MYSQL_ROOT_PASSWORD:?set independent root password}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD=$$MYSQL_PASSWORD mysql -h 127.0.0.1 -u powerops powerops -e "SELECT 1"']
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 60s
+    restart: unless-stopped
+  redis:
+    image: redis:7.4-alpine
+    command: [redis-server, --save, '', --appendonly, 'no']
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      POWER_DEBUG: '0'
+      POWER_DEMO: ${POWER_DEMO:-0}
+      POWER_SECRET_KEY: ${POWER_SECRET_KEY:?set random application secret}
+      POWER_ALLOWED_HOSTS: ${POWER_ALLOWED_HOSTS:-localhost,127.0.0.1}
+      POWER_DB_NAME: powerops
+      POWER_DB_USER: powerops
+      POWER_DB_PASSWORD: ${POWER_DB_PASSWORD}
+      POWER_DB_HOST: mysql
+      POWER_DB_PORT: '3306'
+      POWER_REDIS_URL: redis://redis:6379/2
+    depends_on:
+      mysql: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    volumes:
+      - attachments:/app/var/attachments
+      - ./research/ett:/data/ett:ro
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health/', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 60s
+    restart: unless-stopped
+  scheduler:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      POWER_DEBUG: '0'
+      POWER_SECRET_KEY: ${POWER_SECRET_KEY}
+      POWER_DB_PASSWORD: ${POWER_DB_PASSWORD}
+      POWER_DB_HOST: mysql
+      POWER_DB_PORT: '3306'
+      POWER_REDIS_URL: redis://redis:6379/2
+    command: [sh, -c, 'while true; do python manage.py generate_tasks; sleep 60; done']
+    depends_on:
+      backend: {condition: service_healthy}
+    restart: unless-stopped
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - '${POWER_HTTP_BIND:-127.0.0.1}:${POWER_HTTP_PORT:-8080}:80'
+    depends_on:
+      backend: {condition: service_healthy}
+    restart: unless-stopped
+volumes:
+  mysql-data:
+  attachments:

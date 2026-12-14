@@ -1,0 +1,21 @@
+# Verified runtime closure; Python 3.12+; generated 2026-11-10
+asgiref==3.13.0
+django==5.2.18
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+gunicorn==23.0.0
+joblib==1.5.3
+mysqlclient==2.3.0
+numpy==2.5.4
+packaging==26.3
+pandas==3.0.0
+pillow==12.1.0
+pyjwt==2.15.1
+python-dateutil==4.0.0
+python-dotenv==1.2.4
+redis==7.4.1
+scikit-learn==1.8.0
+scipy==1.18.1
+sqlparse==0.6.0
+threadpoolctl==3.8.0
+tzdata==2026.6

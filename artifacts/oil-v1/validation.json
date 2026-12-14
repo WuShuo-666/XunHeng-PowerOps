@@ -1,0 +1,211 @@
+{
+  "trials": [
+    {
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5377670212579171,
+          "rmse": 0.7060838634097992,
+          "seconds": 17.796815799999877
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.74219920939791,
+          "rmse": 1.179743365719831,
+          "seconds": 18.51391199999989
+        }
+      ],
+      "mae": 0.6399831153279135,
+      "rmse": 0.9429136145648152
+    },
+    {
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5185223099240702,
+          "rmse": 0.6774986266418396,
+          "seconds": 18.51327739999988
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7391278982391256,
+          "rmse": 1.1639961048101053,
+          "seconds": 14.059121100000084
+        }
+      ],
+      "mae": 0.628825104081598,
+      "rmse": 0.9207473657259724
+    },
+    {
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5623917914730487,
+          "rmse": 0.7326759974064172,
+          "seconds": 18.104765499999758
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7028976242096397,
+          "rmse": 1.142679338514346,
+          "seconds": 16.104106299999785
+        }
+      ],
+      "mae": 0.6326447078413442,
+      "rmse": 0.9376776679603817
+    },
+    {
+      "parameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5240919466177395,
+          "rmse": 0.6849384101738283,
+          "seconds": 19.322051099999953
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7112055586707499,
+          "rmse": 1.1452962625397014,
+          "seconds": 24.984474999999748
+        }
+      ],
+      "mae": 0.6176487526442447,
+      "rmse": 0.9151173363567648
+    },
+    {
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 2
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5411837161920994,
+          "rmse": 0.7101382674688314,
+          "seconds": 26.4300760000001
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7532312602261173,
+          "rmse": 1.20159518467629,
+          "seconds": 20.82911869999998
+        }
+      ],
+      "mae": 0.6472074882091083,
+      "rmse": 0.9558667260725606
+    },
+    {
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5200804742822237,
+          "rmse": 0.6805301642815518,
+          "seconds": 19.644107300000087
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7346290635481535,
+          "rmse": 1.1556122982051917,
+          "seconds": 29.97847610000008
+        }
+      ],
+      "mae": 0.6273547689151886,
+      "rmse": 0.9180712312433718
+    },
+    {
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5746076939602357,
+          "rmse": 0.7466836773176473,
+          "seconds": 66.17278679999981
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7119070063845,
+          "rmse": 1.1579874270566228,
+          "seconds": 58.33394999999973
+        }
+      ],
+      "mae": 0.6432573501723678,
+      "rmse": 0.9523355521871351
+    },
+    {
+      "parameters": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      "series": [
+        {
+          "series": "ETTh1",
+          "mae": 0.5309373030215783,
+          "rmse": 0.6940719217859443,
+          "seconds": 51.86450740000009
+        },
+        {
+          "series": "ETTh2",
+          "mae": 0.7046384802048536,
+          "rmse": 1.1329513105994482,
+          "seconds": 49.270513400000254
+        }
+      ],
+      "mae": 0.617787891613216,
+      "rmse": 0.9135116161926963
+    }
+  ],
+  "selected": {
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "min_samples_leaf": 5
+    },
+    "series": [
+      {
+        "series": "ETTh1",
+        "mae": 0.5240919466177395,
+        "rmse": 0.6849384101738283,
+        "seconds": 19.322051099999953
+      },
+      {
+        "series": "ETTh2",
+        "mae": 0.7112055586707499,
+        "rmse": 1.1452962625397014,
+        "seconds": 24.984474999999748
+      }
+    ],
+    "mae": 0.6176487526442447,
+    "rmse": 0.9151173363567648
+  }
+}
